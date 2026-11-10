@@ -39,8 +39,10 @@ gh release download base-models -R stalker99699/omen_ai --dir base-model
 ## Обучение
 
 ```bash
-./run.sh          # версия инкрементируется автоматически (+0.1)
-./run.sh 1.1      # явная версия
+./run.sh              # версия инкрементируется автоматически (+0.1)
+./run.sh 1.1          # явная версия
+./run.sh 1.1 3        # явная версия и число эпох
+./run.sh --epochs 3   # только эпохи (версия +0.1)
 ```
 
 Требования: `ollama`, `python3` (torch, transformers, peft, accelerate, safetensors),

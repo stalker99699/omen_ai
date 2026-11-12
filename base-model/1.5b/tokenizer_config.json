@@ -179,14 +179,6 @@
       "special": false
     },
     "151665": {
-      "content": "<|msg_start|>",
-      "lstrip": false,
-      "normalized": false,
-      "rstrip": false,
-      "single_word": false,
-      "special": true
-    },
-    "151666": {
       "content": "<|next|>",
       "lstrip": false,
       "normalized": false,
@@ -194,15 +186,7 @@
       "single_word": false,
       "special": true
     },
-    "151667": {
-      "content": "<|msg_end|>",
-      "lstrip": false,
-      "normalized": false,
-      "rstrip": false,
-      "single_word": false,
-      "special": true
-    },
-    "151668": {
+    "151666": {
       "content": "<|note|>",
       "lstrip": false,
       "normalized": false,
@@ -212,9 +196,7 @@
     }
   },
   "additional_special_tokens": [
-    "<|msg_start|>",
     "<|next|>",
-    "<|msg_end|>",
     "<|note|>"
   ],
   "bos_token": null,

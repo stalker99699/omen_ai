@@ -1,21 +1,7 @@
 {
   "additional_special_tokens": [
     {
-      "content": "<|msg_start|>",
-      "lstrip": false,
-      "normalized": false,
-      "rstrip": false,
-      "single_word": false
-    },
-    {
       "content": "<|next|>",
-      "lstrip": false,
-      "normalized": false,
-      "rstrip": false,
-      "single_word": false
-    },
-    {
-      "content": "<|msg_end|>",
       "lstrip": false,
       "normalized": false,
       "rstrip": false,

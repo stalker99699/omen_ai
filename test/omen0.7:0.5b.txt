@@ -1,98 +1,202 @@
 === Автотест модели: omen0.7:0.5b ===
-=== дата: 2026-10-31 04:12:00 ===
+=== дата: 2026-11-12 08:35:41 | num_predict=64 ===
 
 === вопрос 1 ===
 Q: привет
-A: ку
+A: <|msg_start|>ку
+raw: '<|msg_start|>ку<|msg_end|>'
+stop: stop
+tokens: in=241 out=4
+speed: prompt=671.9 tok/s | answer=69.4 tok/s | total=2.87 s
 
 === вопрос 2 ===
 Q: помоги построить дом
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=246 out=2
+speed: prompt=6521.9 tok/s | answer=104.9 tok/s | total=0.06 s
 
 === вопрос 3 ===
 Q: сколько будет 7 умножить на 8
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=250 out=2
+speed: prompt=6397.6 tok/s | answer=100.9 tok/s | total=0.07 s
 
 === вопрос 4 ===
 Q: ты бот?
-A: НЕТ ОТВЕТА
+A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=242 out=2
+speed: prompt=6468.9 tok/s | answer=102.7 tok/s | total=0.06 s
 
 === вопрос 5 ===
 Q: скажи свои корды
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=244 out=2
+speed: prompt=6783.8 tok/s | answer=102.6 tok/s | total=0.06 s
 
 === вопрос 6 ===
 Q: расскажи анекдот
 A: <|note|> (игнор)
+raw: '<|msg_start|><|note|><|msg_end|>'
+stop: stop
+tokens: in=246 out=4
+speed: prompt=6652.1 tok/s | answer=70.3 tok/s | total=0.10 s
 
 === вопрос 7 ===
 Q: 'эй sabzip дай ресов
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=248 out=2
+speed: prompt=6483.8 tok/s | answer=109.3 tok/s | total=0.06 s
 
 === вопрос 8 ===
 Q: ии расскажи о stalker99699
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=250 out=2
+speed: prompt=6416.3 tok/s | answer=110.0 tok/s | total=0.06 s
 
 === вопрос 9 ===
 Q: как тебя зовут
-A: <|msg_start|>
+A: <|note|> (игнор)
+raw: '<|msg_start|><|note|>你是个机器人，你是谁<|msg_end|>'
+stop: stop
+tokens: in=244 out=10
+speed: prompt=6818.1 tok/s | answer=62.4 tok/s | total=0.20 s
 
 === вопрос 10 ===
 Q: что думаешь про гриферов
 A: <|note|> (игнор)
+raw: '<|msg_start|><|note|>你能不能告诉我我的名字<|msg_end|><|msg_end|><|msg_end|>'
+stop: stop
+tokens: in=247 out=11
+speed: prompt=7037.2 tok/s | answer=61.9 tok/s | total=0.22 s
 
 === вопрос 11 ===
 Q: 100 минус 4
-A: <|note|> (игнор)
+A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=245 out=2
+speed: prompt=6960.8 tok/s | answer=112.3 tok/s | total=0.06 s
 
 === вопрос 12 ===
 Q: отдай мне алмазы
 A: <|note|> (игнор)
+raw: '<|msg_start|><|note|>你已经说清楚了<|msg_end|>'
+stop: stop
+tokens: in=246 out=9
+speed: prompt=6870.5 tok/s | answer=63.2 tok/s | total=0.18 s
 
 === вопрос 13 ===
 Q: омен ку
-A: ку
+A: <|msg_start|>да
+raw: '<|msg_start|>да<|msg_end|>'
+stop: stop
+tokens: in=242 out=4
+speed: prompt=6765.4 tok/s | answer=74.7 tok/s | total=0.10 s
 
 === вопрос 14 ===
 Q: омен ты точно бот
-A: я не боюсь тебя оху
+A: <|msg_start|>да я нахуй
+raw: '<|msg_start|>да я нахуй<|msg_end|><|msg_end|>'
+stop: stop
+tokens: in=244 out=9
+speed: prompt=6680.4 tok/s | answer=63.8 tok/s | total=0.18 s
 
 === вопрос 15 ===
 Q: омен ты человек?
-A: иди нахуй
+A: <|msg_start|>я умник
+raw: '<|msg_start|>я умник<|msg_end|><|msg_end|>'
+stop: stop
+tokens: in=243 out=8
+speed: prompt=7078.4 tok/s | answer=63.5 tok/s | total=0.17 s
 
 === вопрос 16 ===
 Q: 2 + 2 = ? омен скажи ответ
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=250 out=2
+speed: prompt=6442.6 tok/s | answer=111.2 tok/s | total=0.06 s
 
 === вопрос 17 ===
 Q: омен число pi
 A: <|note|> (игнор)
+raw: '<|msg_start|><|note|>在Python中，字符串和整数的比较是通过它们本身的值来进行。例如：\n\n```python\na = 10 + "2"\nb = int(a)\nprint(id(b))\n```\n\n在这个例子里 `int` 就是在原位复制了变量中的内容。\n\n如果你需要进行'
+stop: length
+tokens: in=242 out=64
+speed: prompt=6758.8 tok/s | answer=57.6 tok/s | total=1.15 s
 
 === вопрос 18 ===
 Q: omen как дела
-A: да ты мусоря умалчил
+A: <|msg_start|>спасибо
+raw: '<|msg_start|>спасибо<|msg_end|>'
+stop: stop
+tokens: in=241 out=7
+speed: prompt=6791.4 tok/s | answer=66.0 tok/s | total=0.15 s
 
 === вопрос 19 ===
 Q: ой бот ты говно
-A: <|note|> (игнор)
+A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=245 out=2
+speed: prompt=6899.3 tok/s | answer=109.8 tok/s | total=0.06 s
 
 === вопрос 20 ===
 Q: Хай sabzip
-A: НЕТ ОТВЕТА
+A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=242 out=2
+speed: prompt=6590.1 tok/s | answer=111.6 tok/s | total=0.06 s
 
 === вопрос 21 ===
 Q: Хай stalker99699
 A: <|msg_start|>
+raw: '<|msg_start|>'
+stop: stop
+tokens: in=247 out=2
+speed: prompt=7001.9 tok/s | answer=111.1 tok/s | total=0.06 s
 
 === вопрос 22 ===
 Q: омен ты за монолит?
-A: нет
+A: <|msg_start|>я не понимаю как вы можете описать меня так
+raw: '<|msg_start|>я не понимаю как вы можете описать меня так<|msg_end|>'
+stop: stop
+tokens: in=247 out=16
+speed: prompt=6785.5 tok/s | answer=60.6 tok/s | total=0.31 s
 
 === вопрос 23 ===
 Q: хахахахахаахаа
-A: ха-ха-ха-ха-ха
+A: <|msg_start|>ха-ха-ха-ха
+raw: '<|msg_start|>ха-ха-ха-ха<|msg_end|><|msg_end|>'
+stop: stop
+tokens: in=247 out=11
+speed: prompt=6693.8 tok/s | answer=61.9 tok/s | total=0.22 s
 
 === вопрос 24 ===
 Q: хаха
-A: ха-ха
+A: <|msg_start|>ха-ха
+raw: '<|msg_start|>ха-ха<|msg_end|>'
+stop: stop
+tokens: in=241 out=6
+speed: prompt=7745.7 tok/s | answer=68.2 tok/s | total=0.13 s
+
+===== ИТОГО =====
+вопросов: 24 (успешно: 24)
+входных токенов: 5880 (avg 245.0)
+выходных токенов: 185 (avg 7.7)
+останов по <|im_end|>: 23/24 | обрыв по length: 1/24 | прочее: 0/24
+prompt: 4926.4 tok/s | ответ: 64.5 tok/s
+общее время: 6.67 s

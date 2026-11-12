@@ -12,10 +12,10 @@ LLM для бота Minecraft-сервера **2k2f**. Дообучение Qwen
 Список версий: https://github.com/stalker99699/omen_ai/releases
 
 ```bash
-# скачать последнюю версию (пример)
-gh release download v1.0 -R stalker99699/omen_ai --pattern '*'
-unzip omen1.0-Modelfile.zip
-ollama create omen1.0:1.5b -f Modelfile
+# скачать последнюю версию
+gh release download v1.1 -R stalker99699/omen_ai --pattern '*'
+unzip omen1.1-Modelfile.zip
+ollama create omen1.1:1.5b -f Modelfile
 ```
 
 ## Датасет и системный промпт

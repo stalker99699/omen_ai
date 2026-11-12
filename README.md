@@ -35,30 +35,3 @@ ollama create omen1.0:1.5b -f Modelfile
 ```bash
 gh release download base-models -R stalker99699/omen_ai --dir base-model
 ```
-
-## Обучение
-
-```bash
-./run.sh              # версия инкрементируется автоматически (+0.1)
-./run.sh 1.1          # явная версия
-./run.sh 1.1 3        # явная версия и число эпох
-./run.sh --epochs 3   # только эпохи (версия +0.1)
-```
-
-Требования: `ollama`, `python3` (torch, transformers, peft, accelerate, safetensors),
-`llama.cpp` в `~/llama.cpp`, >= 12 ГБ RAM, >= 14 ГБ диска.
-
-Пайплайн: `run.sh` → `train.sh` → `train.py` (LoRA) → merge в GGUF → `ollama create` → автотест.
-В начале обучения `train.sh` публикует датасет/промпт, в конце — релиз версии
-(`gh_publish.sh`; при недоступности GitHub обучение продолжается).
-
-## Скрипты
-
-| файл | назначение |
-| --- | --- |
-| `run.sh` | проверка ресурсов, инкремент версии, фоновый запуск |
-| `train.sh` | подготовка базы, обучение, merge, публикация релиза, автотест |
-| `train.py` | LoRA-обучение (CPU) |
-| `build.sh` | пересборка версии в Ollama из сохранённого GGUF |
-| `gh_publish.sh` | публикация датасета и релизов в GitHub |
-| `cleanup.sh` | удаление старых сборок из Ollama |

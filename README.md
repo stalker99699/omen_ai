@@ -13,9 +13,9 @@ LLM для бота Minecraft-сервера **2k2f**. Дообучение Qwen
 
 ```bash
 # скачать последнюю версию
-gh release download v1.1 -R stalker99699/omen_ai --pattern '*'
+gh release download v1.3 -R stalker99699/omen_ai --pattern '*'
 unzip omen1.1-Modelfile.zip
-ollama create omen1.1:1.5b -f Modelfile
+ollama create omen1.1:3.5b -f Modelfile
 ```
 
 ## Датасет и системный промпт

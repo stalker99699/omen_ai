@@ -4,7 +4,7 @@
 - `0.5b/` — omen-base 0.5B (Qwen2.5-0.5B-Instruct + спецтокены, без CJK);
 - `1.5b/` — omen-base 1.5B (Qwen2.5-1.5B-Instruct + спецтокены, без CJK).
 
-Веса баз в формате GGUF q8_0 приложены к релизу [`base-models-v3`](../releases/tag/base-models-v3):
+Веса баз в формате GGUF q8_0 приложены к релизу [`base-models-v3`](https://github.com/stalker99699/omen_ai/releases#release-base-models-v3):
 - `omen-base-0.5b-q8_0.gguf`
 - `omen-base-1.5b-q8_0.gguf`
 
